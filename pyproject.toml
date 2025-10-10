@@ -1,0 +1,14 @@
+[project]
+name = "langgraph"
+version = "0.1.0"
+description = "Basic Python project skeleton"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{ name = "Your Name" }]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"

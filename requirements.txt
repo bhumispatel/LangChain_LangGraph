@@ -1,1 +1,7 @@
 pytest
+langchain_openai
+langchain_community
+langchain
+python-dotenv
+beautifulsoup4
+tiktoken
